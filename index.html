@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy policy for SoundDeck: Volume &amp; Booster</title>
+  <link rel="canonical" href="https://krixoko.github.io/sounddeck-privacy/">
+  <link rel="alternate" hreflang="de" href="https://krixoko.github.io/sounddeck-privacy/de.html">
+  <link rel="alternate" hreflang="en" href="https://krixoko.github.io/sounddeck-privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://krixoko.github.io/sounddeck-privacy/">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #F7F9F8;
+      --surface: #EBF0EE;
+      --fg: #06525C;
+      --muted: #2F737D;
+      --accent: #06525C;
+      --hairline: rgba(6, 82, 92, 0.16);
+      font: 17px/1.65 system-ui, -apple-system, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #043238;
+        --surface: #06444D;
+        --fg: #F7F9F8;
+        --muted: #C1D0D2;
+        --accent: #7EE8D8;
+        --hairline: rgba(247, 249, 248, 0.16);
+      }
+    }
+    body {
+      max-width: 46rem;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem 3rem;
+      background: var(--bg);
+      color: var(--fg);
+    }
+    nav {
+      display: flex;
+      justify-content: flex-end;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--hairline);
+      margin-bottom: 1.75rem;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    h1, h2 { line-height: 1.25; }
+    h2 { margin-top: 2rem; font-size: 1.25rem; }
+    .meta { color: var(--muted); }
+    address { font-style: normal; }
+  </style>
+</head>
+<body>
+<nav><a href="de.html" hreflang="de">Deutsch</a></nav>
+<main>
+  <h1>Privacy policy for SoundDeck: Volume &amp; Booster</h1>
+  <p class="meta">Last updated 3 December 2026</p>
+
+  <h2>Controller and contact</h2>
+  <address>
+    Alex Ovcinnikov<br>
+    c/o IP-Management #6542<br>
+    Ludwig-Erhard-Straße 18<br>
+    20459 Hamburg, Germany<br>
+    <a href="mailto:kroxoko@gmail.com">kroxoko@gmail.com</a>
+  </address>
+
+  <h2>Local audio processing, profiles, and settings</h2>
+  <p>SoundDeck: Volume &amp; Booster processes all audio levels, boost gain, equalizer curves, speaker-protection limiter settings, sound profiles, Bluetooth device rules, and home screen widget snapshots locally on your Android device using private app storage (Room and DataStore). SoundDeck never records microphone or audio streams, requires no user account, does not replace your home launcher or search engine, and sends no audio or profile data to a developer server.</p>
+
+  <h2>Permissions used on device</h2>
+  <ul>
+    <li><strong>Audio settings (<code>MODIFY_AUDIO_SETTINGS</code>):</strong> Required to adjust media, call, ringtone, notification, alarm, and system streams and to configure Android audio effects (<code>DynamicsProcessing</code>, <code>LoudnessEnhancer</code>, <code>Equalizer</code>, <code>BassBoost</code>).</li>
+    <li><strong>Do Not Disturb access (<code>ACCESS_NOTIFICATION_POLICY</code>):</strong> Optional system access requested only if you want SoundDeck to mute or change ringtone and notification volumes during timed mute or sound profiles.</li>
+    <li><strong>Bluetooth device names (<code>BLUETOOTH_CONNECT</code>):</strong> Optional permission on Android 12+ used solely on-device to identify connected audio outputs and apply your saved Bluetooth volume rules.</li>
+    <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Optional permission used for local timed-mute restore notices when enabled.</li>
+  </ul>
+
+  <h2>Advertising and consent</h2>
+  <p>In the free version, SoundDeck displays an adaptive Google AdMob banner strictly on the Profiles and Settings screens (never inside the Boost Dial, Streams, Equalizer, or Audio Home views). Google may process IP addresses, approximate location, device or advertising identifiers, ad interactions, and diagnostics to deliver, measure, and protect ads. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a> and <a href="https://policies.google.com/technologies/partner-sites">Google’s explanation of data use on partner apps</a>.</p>
+  <p>Google User Messaging Platform checks consent requirements on startup and determines ad eligibility based on region and your choices under Article 6(1)(a) GDPR. Where consent options apply, you can review or withdraw them under <strong>Settings → Privacy preferences</strong>.</p>
+
+  <h2>One-time purchase (SoundDeck Pro)</h2>
+  <p>Google Play processes the optional <em>SoundDeck Pro</em> lifetime one-time purchase (<code>sounddeck_pro</code>) through your Google Play account. SoundDeck receives only the purchase verification and entitlement status needed to remove banner ads permanently and unlock custom 10-band EQ curves, unlimited profiles, and unlimited Bluetooth rules under Article 6(1)(b) GDPR. Payment details remain with Google Play.</p>
+
+  <h2>Deletion, children, and rights</h2>
+  <p>You can delete individual custom EQ presets, sound profiles, or Bluetooth rules inside SoundDeck, or remove all private app data at any time by clearing app storage or uninstalling the app. SoundDeck is not directed at children under 13 (or the applicable local minimum age).</p>
+  <p>GitHub Pages hosts this page and processes technical connection metadata such as IP addresses without first-party analytics or advertising scripts. If you email the controller, your address and message are processed solely to handle your inquiry. Under the GDPR you have rights of access, rectification, erasure, restriction, data portability, objection, and complaint to a supervisory authority.</p>
+</main>
+</body>
+</html>
