@@ -54,7 +54,7 @@
 <nav><a href="de.html" hreflang="de">Deutsch</a></nav>
 <main>
   <h1>Privacy policy for SoundDeck: Volume &amp; Booster</h1>
-  <p class="meta">Last updated 3 December 2026</p>
+  <p class="meta">Last updated 7 December 2026</p>
 
   <h2>Controller and contact</h2>
   <address>
@@ -66,14 +66,15 @@
   </address>
 
   <h2>Local audio processing, profiles, and settings</h2>
-  <p>SoundDeck: Volume &amp; Booster processes all audio levels, boost gain, equalizer curves, speaker-protection limiter settings, sound profiles, Bluetooth device rules, and home screen widget snapshots locally on your Android device using private app storage (Room and DataStore). SoundDeck never records microphone or audio streams, requires no user account, does not replace your home launcher or search engine, and sends no audio or profile data to a developer server.</p>
+  <p>SoundDeck: Volume &amp; Booster processes all audio levels, boost gain, multi-band dynamics, stereo balance, 10-band equalizer curves, offline headphone AutoEQ profiles, local hearing calibration curves, acoustic test tones, sleep fade-out timers, volume lock limits, speaker-protection limiter settings, sound profiles, daily schedules, Bluetooth device rules, and home screen widget snapshots strictly locally on your Android device using private app storage (Room and DataStore). SoundDeck never records microphone or audio streams, requires no user account, does not replace your home launcher or search engine, and sends no audio, hearing, or profile data to a developer server.</p>
 
   <h2>Permissions used on device</h2>
   <ul>
     <li><strong>Audio settings (<code>MODIFY_AUDIO_SETTINGS</code>):</strong> Required to adjust media, call, ringtone, notification, alarm, and system streams and to configure Android audio effects (<code>DynamicsProcessing</code>, <code>LoudnessEnhancer</code>, <code>Equalizer</code>, <code>BassBoost</code>).</li>
     <li><strong>Do Not Disturb access (<code>ACCESS_NOTIFICATION_POLICY</code>):</strong> Optional system access requested only if you want SoundDeck to mute or change ringtone and notification volumes during timed mute or sound profiles.</li>
     <li><strong>Bluetooth device names (<code>BLUETOOTH_CONNECT</code>):</strong> Optional permission on Android 12+ used solely on-device to identify connected audio outputs and apply your saved Bluetooth volume rules.</li>
-    <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Optional permission used for local timed-mute restore notices when enabled.</li>
+    <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Optional permission used for local timed-mute restore notices and the persistent audio DSP status notification when enabled.</li>
+    <li><strong>Audio foreground service (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>):</strong> Keeps your active boost, speaker-protection limiter, and equalizer DSP session alive during background audio playback with a visible notification offering instant Mute and Stop controls.</li>
   </ul>
 
   <h2>Advertising and consent</h2>
@@ -81,7 +82,7 @@
   <p>Google User Messaging Platform checks consent requirements on startup and determines ad eligibility based on region and your choices under Article 6(1)(a) GDPR. Where consent options apply, you can review or withdraw them under <strong>Settings → Privacy preferences</strong>.</p>
 
   <h2>One-time purchase (SoundDeck Pro)</h2>
-  <p>Google Play processes the optional <em>SoundDeck Pro</em> lifetime one-time purchase (<code>sounddeck_pro</code>) through your Google Play account. SoundDeck receives only the purchase verification and entitlement status needed to remove banner ads permanently and unlock custom 10-band EQ curves, unlimited profiles, and unlimited Bluetooth rules under Article 6(1)(b) GDPR. Payment details remain with Google Play.</p>
+  <p>Google Play processes the optional <em>SoundDeck Pro</em> lifetime one-time purchase (<code>sounddeck_pro</code>) through your Google Play account. SoundDeck receives only the purchase verification and entitlement status needed to remove banner ads permanently and unlock custom 10-band EQ curves, headphone AutoEQ, personal hearing calibration, acoustic lab tools, Pro dynamics, stereo balance, sleep fade-out, volume lock, Pro themes, daily schedules, unlimited profiles, and unlimited Bluetooth rules under Article 6(1)(b) GDPR. Payment details remain with Google Play.</p>
 
   <h2>Deletion, children, and rights</h2>
   <p>You can delete individual custom EQ presets, sound profiles, or Bluetooth rules inside SoundDeck, or remove all private app data at any time by clearing app storage or uninstalling the app. SoundDeck is not directed at children under 13 (or the applicable local minimum age).</p>
